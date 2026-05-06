@@ -1,0 +1,324 @@
+ 
+
+.class1{
+
+  background: linear-gradient(135deg, #8bedcc, #bcffd7, #96ffe6);}
+  
+  /* background: linear-gradient(135deg, #e6fff4 0%, #c1f0db 40%, #7fd1ae 100%);} */
+
+/* ADDITIVE AWARE Name */
+ .main{
+   display: block;
+   display: inline;
+   text-align: center;
+   padding-top:15px ;
+   margin-left: 420px;
+   padding-top: 10px;
+   color: rgb(0, 0, 0);
+   text-decoration: underline 3px solid rgb(0, 0, 0);
+   
+ }
+
+ /* Analyze Food Additive & Check Their Safety! */
+ .p{
+   text-align: center;
+   font-size: 20px;
+   color: rgb(1, 0, 0);
+ }
+ 
+
+
+/* search box  */
+ .div1{
+   display: flex;
+   width: 500px;
+   height: 100px;
+   background-color: rgb(254, 237, 215);
+   margin:40px auto ;
+   
+   
+   border-radius: 10px;
+   border-style: solid;
+  
+ }
+
+ /* search box part  */
+.div2{
+   width: 400px;
+   height:30px ;
+  
+   margin: 20px auto ;
+   
+   
+}
+
+/* seacrch box part */
+.input1{
+   width: 400px;
+   height: 25px;
+   display: flex;
+   margin: 3px auto;
+   border-style: solid;
+   border-color: black;
+   border-radius: 10px;
+   text-align: center;
+
+}
+
+/* .div3{
+   width: 100px;
+   height: 30px;
+   
+  
+
+} */
+
+/* seacrch now */
+ .button1{
+         
+         display: flex;
+         margin-left: 300px;
+         margin-top: 5px;
+         background-color: rgb(47, 241, 255);
+         border-radius: 5px;
+
+ }
+
+  /* 1st slide three box  */
+ .parent{
+  width: 100%;
+ display: flex;
+ justify-content: center;
+ gap: 60px;
+ margin-top: 80px;
+ 
+
+ }
+
+
+ /* Health Insights  */
+.box1{
+  
+  width: 350px;
+  height: 250px;
+
+  background-color: white;
+  border-radius: 10px;
+  border-style: dotted;
+
+justify-content: center;
+align-items: flex-start;
+padding-top: 10px;
+
+gap: 10px;
+text-align: center;
+display: block;
+}
+
+ /* Health Insights  */
+.box1 img{
+  max-width: 50%;
+  height: auto;
+  margin: auto;
+  margin-top: -15px;
+  display: flex;
+}
+
+
+/* UPLOADE FILE */
+.box2{
+  width: 350px;
+  height: 250px;
+  background-color: rgb(254, 237, 215);
+  border-radius: 10px;
+  border-style: dotted;
+
+  display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding-top: 10px;
+gap: 10px;
+text-align: center;
+display: block;
+}
+
+/* UPLOADE FILE */
+.box2 img{
+  max-width: 45%;
+  height: auto;
+  margin: auto;
+  margin-top: -15px;
+  display: flex;
+}
+
+
+/* RESULT */
+.box3{
+width: 350px;
+  height: 250px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  border-style: dotted;
+
+   display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding-top: 10px;
+gap: 10px;
+text-align: center;
+display: block;
+
+
+}
+
+/* RESULT */
+.box3 img{
+  max-width: 50%;
+  height: auto;
+  margin: auto;
+  margin-top: -15px;
+  display: flex;
+}
+
+
+
+ 
+
+
+
+
+
+ /* Make informed Choices Scan your Food Lable */
+ .bigbox1{
+
+   width: 600px;
+   height: 300px;
+   background-color: rgb(255, 255, 255);
+   margin: auto;
+   margin-top: 100px;
+   border-radius: 10px;
+   border-style: solid;
+   display: flex;
+
+ }
+
+.right img{
+  width: 300px;
+  height: auto;
+
+
+}
+
+.left{
+  max-width: 300px;
+  margin-left: 30px;
+  margin-top: 50px;
+
+ 
+}
+
+
+/*Safe & Healthy Diet:*/
+ .parent1{
+  width: 100%;
+ 
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+ }
+
+ /*Safe & Healthy Diet:*/
+ /* why Scan products? */
+ /* Our Initiative */
+
+ .bos1, .bos2, .bos3{
+
+   width: 350px;
+   height: 200px;
+   margin: auto;
+   margin-top: 50px;
+   display: flex;
+   background-color: rgb(248, 248, 248);
+   border-radius: 10px;
+   border-style: dashed;
+ }
+
+ .right1 img{
+  width: 150px;
+  height: auto;
+  margin-top: 25px;
+
+ }
+ .right2 img{
+  width: 130px;
+  height: auto;
+  margin-top: 30px;
+
+ }
+
+ .left2 {
+  width: 200px;
+  height: auto;
+  margin-left: 10px;
+  
+  
+
+ }
+
+ 
+
+ 
+/* our blue part collection  */
+
+.footer{
+  border-radius: 5px;
+  margin-top: 80px;
+  display: flex;        
+  justify-content: space-around;
+  background-color:#2c2a27;
+  padding: 40px;
+}
+
+.col{
+  display: flex;
+  flex-direction: column;  
+}
+
+.footer a{
+  color: white;
+  text-decoration: none;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+.footer a:hover{
+  color: yellow;
+  padding-left: 5px;
+}
+
+
+
+
+ 
+
+
+
+
+
+ .paragraf2{
+  font-size: 20px; 
+
+text-align: center;
+margin-top: 40px;
+
+}
+
+.paragraf3{
+  
+  margin-top: 10px;
+  height: 20px;
+  background-color:#2c2a27;
+  
+}
